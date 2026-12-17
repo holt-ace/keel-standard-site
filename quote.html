@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delivery Estimate | Keel Standard Maritime</title>
+<style>body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1a1a1a;margin:0}.wrap{max-width:640px;margin:0 auto;padding:36px 20px}h1{color:#0a1f44}label{display:block;margin:16px 0 6px;font-weight:600}select,input{width:100%;padding:11px;font-size:16px;border:1px solid #d9dee6;border-radius:6px}.out{background:#f4f6f9;border:1px solid #d9dee6;border-radius:8px;padding:20px;margin-top:24px;font-size:18px}.out strong{color:#0a1f44;font-size:26px}</style></head>
+<body><div class="wrap"><h1>Delivery Estimate</h1>
+<p>Rough numbers from the published rate card. Every job gets a written quote after boat and route review.</p>
+<label>Job type</label><select id="type"><option value="500">Local day work, $500/day</option><option value="600" selected>Coastal delivery, $600/day</option><option value="700">Offshore delivery, $700/day</option><option value="550">Relief captain, $550/day</option></select>
+<label>Running days</label><input id="days" type="number" value="3" min="1">
+<label>Prep days, full rate</label><input id="prep" type="number" value="1" min="0">
+<label>Travel and weather days, half rate</label><input id="lay" type="number" value="1" min="0">
+<label>Crew</label><select id="crew"><option value="0">None</option><option value="250">Deckhand, $250/day</option><option value="300">Mate, $300/day</option></select>
+<div class="out" id="out"></div>
+<p>Plus travel, fuel, dockage, and provisions at cost. 50% deposit to book.</p>
+<p><a href="index.html">Back to keelstandard.com</a></p></div>
+<script>
+function calc(){var r=+type.value,d=+days.value||0,p=+prep.value||0,l=+lay.value||0,c=+crew.value;
+var cap=r*(d+p)+r*0.5*l, crew=c*(d+p+l), total=Math.max(cap+crew,1000);
+out.innerHTML='Estimated captain and crew fee<br><strong>$'+total.toLocaleString()+'</strong><br>Deposit to book: $'+(total/2).toLocaleString();}
+document.querySelectorAll('select,input').forEach(function(e){e.addEventListener('input',calc)});calc();
+</script></body></html>
