@@ -23,8 +23,10 @@
   section{padding:44px 0;border-bottom:1px solid var(--line)}
   h2{color:var(--navy);font-size:26px;margin:0 0 16px}
   .creds{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
-  .creds li{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .creds li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}}
   .card{border:1px solid var(--line);border-radius:8px;padding:20px}
   .card h3{margin:0 0 8px;color:var(--navy);font-size:18px}
   .card p{margin:0;color:#333}
