@@ -4,15 +4,15 @@
 <meta property="og:title" content="Captain Asa Holt, Keel Standard Maritime">
 <meta property="og:description" content="Delivery and relief captain, San Pedro CA. Tap to save contact.">
 <meta property="og:image" content="https://keelstandard.com/assets/KeelStandardMarkGold.png">
-<style>body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0a1f44;color:#fff;margin:0;text-align:center}.wrap{max-width:420px;margin:0 auto;padding:48px 24px}img.mark{height:130px}h1{margin:16px 0 4px;font-size:30px}.sub{color:#dbe4f2;margin-bottom:28px}a.btn,button.btn{display:block;width:100%;box-sizing:border-box;background:#f5a623;color:#111;font-weight:700;font-size:16px;padding:15px;border-radius:8px;text-decoration:none;margin:12px 0;border:0;cursor:pointer;font-family:inherit}a.ghost,button.ghost{background:transparent;color:#fff;border:2px solid #fff}img.qr{height:150px;background:#fff;padding:8px;border-radius:8px;margin-top:26px}.hint{color:#dbe4f2;font-size:14px;margin-top:10px}</style></head>
+<style>body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0a1f44;color:#fff;margin:0;text-align:center}.wrap{max-width:420px;margin:0 auto;padding:48px 24px}img.mark{height:130px}h1{margin:16px 0 4px;font-size:30px}.sub{color:#dbe4f2;margin-bottom:28px}a.btn,button.btn{display:block;width:100%;box-sizing:border-box;background:#f5a623;color:#111;font-weight:700;font-size:16px;padding:15px;border-radius:8px;text-decoration:none;margin:12px 0;border:0;cursor:pointer;font-family:inherit}a.ghost,button.ghost{background:transparent;color:#fff;border:2px solid #fff}img.qr{height:150px;background:#fff;padding:8px;border-radius:8px;margin-top:26px}.hint{color:#dbe4f2;font-size:14px;margin-top:10px}.row{display:flex;gap:12px}.row .btn{flex:1;padding:12px;font-size:15px}</style></head>
 <body><div class="wrap">
 <img class="mark" src="assets/KeelStandardMarkGold.png" alt="Keel Standard mark">
 <h1>Captain Asa Holt</h1><div class="sub">Keel Standard Maritime, San Pedro CA<br>Delivery and Relief Captain</div>
-<a class="btn" href="ace-holt.vcf" download="Captain-Asa-Holt.vcf">Save to Contacts</a>
 <a class="btn" href="tel:+17207057814">Call 720.705.7814</a>
 <a class="btn ghost" href="sms:+17207057814">Text</a>
 <a class="btn ghost" href="mailto:ace@keelstandard.com">ace@keelstandard.com</a>
-<button class="btn ghost" id="shareBtn" type="button">Share This Card</button>
+<div class="row"><a class="btn ghost" href="ace-holt.vcf" download="Captain-Asa-Holt.vcf">Save Contact</a>
+<button class="btn ghost" id="shareBtn" type="button">Share Card</button></div>
 <a class="btn ghost" href="index.html">keelstandard.com</a>
 <img class="qr" src="assets/qr-keelstandard.png" alt="QR code to keelstandard.com">
 <div class="hint">Scan to open keelstandard.com</div>
@@ -21,7 +21,7 @@
 document.getElementById('shareBtn').addEventListener('click', async function(){
   var data={title:'Captain Asa Holt, Keel Standard Maritime',text:'Captain Asa Holt, delivery and relief captain, San Pedro CA. 720.705.7814, ace@keelstandard.com',url:'https://keelstandard.com/card.html'};
   if(navigator.share){ try{ await navigator.share(data); }catch(e){} }
-  else if(navigator.clipboard){ await navigator.clipboard.writeText(data.url); this.textContent='Link Copied'; setTimeout(()=>this.textContent='Share This Card',2000); }
+  else if(navigator.clipboard){ await navigator.clipboard.writeText(data.url); this.textContent='Link Copied'; setTimeout(()=>this.textContent='Share Card',2000); }
   else { prompt('Copy this link', data.url); }
 });
 </script></body></html>
